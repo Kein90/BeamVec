@@ -1,4 +1,9 @@
-# BeamVec
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
+    <img src="logo-light.png" alt="BeamVec" width="330">
+  </picture>
+</h1>
 
 I do steel takeoffs in Bluebeam Revu. Most of the time goes into tracing. Click one end of the beam, click the other end, type W16X26, type the connections, go to the next one. A few hundred beams later you start on the next floor.
 
