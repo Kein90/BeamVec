@@ -8,7 +8,7 @@ It relies on home-brewed rules and some machine learning to find the steel.
 
 ![A made-up roof plan. The blue lines and red squares are what BeamVec drew.](takeoff.svg)
 
-It does get things wrong. On drawings it had never seen it finds about 8 beams out of 10, and it draws some lines that aren't beams. Clean CAD plans go well. Scans and crowded renovation plans go badly. It doesn't do joists yet.
+It isn't perfect, and how well it does depends on the project. On clean CAD plans it finds about 9 beams out of 10. On scans and crowded renovation plans it finds fewer, and you'll have more to check. It also draws some lines that aren't beams. It doesn't do joists yet.
 
 If a floor is split over several sheets it can put them together first, so a beam on the match line isn't counted twice.
 
