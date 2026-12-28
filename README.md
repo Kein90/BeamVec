@@ -4,6 +4,8 @@ I do steel takeoffs in Bluebeam Revu. Most of the time goes into tracing. Click 
 
 I'm writing a program that does the tracing. You give it the PDF and it looks for the framing plans, draws the beams and columns as Revu length measurements and fills in size, length and end connections, in the columns you already use. After that you go through it in Revu and fix what it got wrong.
 
+It relies on home-brewed rules and some machine learning to find the steel.
+
 ![A made-up roof plan. The blue lines and red squares are what BeamVec drew.](takeoff.svg)
 
 It does get things wrong. On drawings it had never seen it finds about 8 beams out of 10, and it draws some lines that aren't beams. Clean CAD plans go well. Scans and crowded renovation plans go badly. It doesn't do joists yet.
