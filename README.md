@@ -18,6 +18,6 @@ There's nothing to download yet. I'm testing it on Windows with Revu. It will al
 
 There will be a free version with a weekly limit, and a paid one without the limit.
 
-If you want to hear when it's out, leave your email on beamvec.com. If you do takeoffs and something about this sounds wrong to you, open an issue. I'd like to know before I build the wrong thing.
+If you want to hear when it's out, leave your email on [beamvec.com](https://beamvec.com). If you do takeoffs and something about this sounds wrong to you, open an issue. I'd like to know before I build the wrong thing.
 
 The code is not open source. If you make estimating or detailing software and want to build this into it, write to me: contact@beamvec.com
